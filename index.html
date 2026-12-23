@@ -6,14 +6,22 @@
 <meta name="color-scheme" content="light">
 <title>歴史瞬答</title>
 <style>
-  :root { color-scheme: light; --bg:#FAF7EF; --text:#2b2522; --muted:#5f5650; --accent:#A84D40; }
+  :root { color-scheme: light; --bg:#FAF7EF; --surface:#ffffff; --text:#2b2522; --muted:#5f5650; --border:#e6dfd2; --accent:#A84D40; }
+  *, *::before, *::after { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   body { margin: 0; background: var(--bg); color: var(--text);
     font-family: system-ui, -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
-    font-size: 16px; line-height: 1.85; }
+    font-size: 16px; line-height: 1.85; overflow-wrap: anywhere; line-break: strict; }
   main { max-width: 720px; margin: 0 auto; padding: 32px 20px 48px; }
   h1 { font-size: 1.6rem; margin: 0 0 4px; border-left: 6px solid var(--accent); padding-left: 12px; }
+  section { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 4px 18px 10px; margin: 14px 0; }
+  h2 { font-size: 1.1rem; margin: 14px 0 6px; color: var(--accent); }
   p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 1.4em; }
+  li { margin: 4px 0; }
+  dl { margin: 8px 0; }
+  dt { font-weight: 700; margin: 14px 0 2px; }
+  dd { margin: 0 0 8px; }
   a { color: var(--accent); }
   footer { color: var(--muted); font-size: 0.85rem; text-align: center; margin-top: 32px; }
 </style>
@@ -26,6 +34,32 @@
 <ul>
 <li><a href="privacy/">プライバシーポリシー</a></li>
 </ul>
+
+<section>
+<h2>サポート・お問い合わせ</h2>
+<p>ご質問・不具合のご報告は、次のメールアドレスまでお送りください。</p>
+<ul>
+<li>メール：<a href="mailto:oreisdesu@gmail.com">oreisdesu@gmail.com</a></li>
+</ul>
+<p>不具合のご報告では、お使いの iPhone の機種と iOS のバージョン、発生した画面と操作を教えていただけると助かります。お返事までお時間をいただく場合があります。</p>
+</section>
+
+<section>
+<h2>よくある質問</h2>
+<dl>
+<dt>無料で遊べますか？</dt>
+<dd>はい。すべての機能を無料で利用できます。広告の表示やアプリ内課金はありません。</dd>
+<dt>「不在」とは何ですか？</dt>
+<dd>出題された日付の時点で、その役職に就いていた人がいない場合の答えです。役職がまだ置かれていない時期や、廃止された後の時期も含みます。</dd>
+<dt>インターネットへの接続は必要ですか？</dt>
+<dd>クイズ・記録などの機能は、接続しなくても遊べます。</dd>
+<dt>機種変更をすると記録は引き継がれますか？</dt>
+<dd>プレイ記録は端末内にだけ保存されるため、機種変更やバックアップからの復元の際の引き継ぎは保証できません。</dd>
+<dt>出題の出典はどこで確認できますか？</dt>
+<dd>出題の根拠となった在任・不在の期間と出典は、各モードの解答確認で表示されます（練習モードでは回答のたびに表示されます）。出典の一覧は、ホーム画面右上の歯車のボタンから開く「設定」の「出典・ライセンス」で確認できます。</dd>
+</dl>
+</section>
+
 <footer>© 俺is（オレイズ）</footer>
 </main>
 </body>
